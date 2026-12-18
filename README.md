@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="screenshots/oracle-health-checks-banner.png" width="100%">
-</p>
 
 # Oracle Health Checks
 
